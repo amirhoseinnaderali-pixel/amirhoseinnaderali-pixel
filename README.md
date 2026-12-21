@@ -6,13 +6,13 @@ I study how language models generate and check code. When a program fails, how s
 
 ## Selected research
 
-**[Execution feedback and inference cost](https://github.com/amirhoseinnaderali-pixel/efficient-reasoning-research)**  
+**[Execution feedback and inference cost](https://github.com/amirhoseinnaderali-pixel/efficient-reasoning-research)**<br>
 I compared seven strategies on 100 HumanEval-derived tasks. The study reports 87% hidden-test success with execution feedback and 72% with a single generation. Feedback used about 2.2 times as many tokens. A comparison at equal token use would help isolate the effect of feedback.
 
-**[Selecting a solution from the same candidates](https://github.com/amirhoseinnaderali-pixel/graph-structured-reasoning-research)**  
+**[Selecting a solution from the same candidates](https://github.com/amirhoseinnaderali-pixel/graph-structured-reasoning-research)**<br>
 Graph aggregation scored 61.5% and similarity ranking scored 60.5%. The reported paired interval for the difference includes zero. Adding verification to graph aggregation raised the recorded score to 71.0%.
 
-**[Training and sampling under a compute budget](https://github.com/amirhoseinnaderali-pixel/training-vs-inference-compute-research)**  
+**[Training and sampling under a compute budget](https://github.com/amirhoseinnaderali-pixel/training-vs-inference-compute-research)**<br>
 I compared five allocations of estimated compute between fine-tuning and generation. The outcome measures whether any candidate passes hidden tests. The number of attempts varies across allocations.
 
 These results come from study summaries. The public archives for the inference and allocation studies lack the complete task-level records needed to recompute the tables.
