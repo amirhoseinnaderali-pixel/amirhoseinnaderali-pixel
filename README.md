@@ -15,7 +15,7 @@ Graph aggregation scored 61.5% and similarity ranking scored 60.5%. The reported
 **[Training and sampling under a compute budget](https://github.com/amirhoseinnaderali-pixel/training-vs-inference-compute-research)**<br>
 I compared five allocations of estimated compute between fine-tuning and generation. The outcome measures whether any candidate passes hidden tests. The number of attempts varies across allocations.
 
-These results come from study summaries. The public archives for the inference and allocation studies lack the complete task-level records needed to recompute the tables.
+These results come from study summaries. The public repositories lack the complete task-level records needed to recompute these comparisons. The inference study includes a script for checking the accuracy–token frontier from its summary table.
 
 ## Evaluation and systems
 
